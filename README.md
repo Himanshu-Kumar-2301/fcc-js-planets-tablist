@@ -1,6 +1,6 @@
-# Planets Tablist
+# 🪐 Planets Tablist
 
-*Tablist using js.*
+An interactive tablist component that lets users explore information about different planets. This project demonstrates JavaScript event handling, DOM manipulation, and accessible tablist design, making it a strong showcase of front‑end development and usability.
 
 ---
 
@@ -20,15 +20,16 @@
 
 ## 📸 Screenshots
 
-![Screenshot](./assets/images/screenshot.jpeg)
+![Screenshot](./assets/images/screenshot.gif)
 
 ---
 
 ## 📚 Features
 
-- Feature 1: Brief description
-- Feature 2: Brief description
-- Feature 3: Brief description
+- **Accessible Tablist**: Keyboard‑friendly navigation with ARIA roles.
+- **Dynamic Content**: Displays planet details when tabs are selected.
+- **Responsive Layout**: Works seamlessly across desktop and mobile devices.
+- **Clean UI**: Clear separation of tabs and content for better readability.
 
 ---
 
@@ -63,8 +64,9 @@ root/
 
 ## 📌 Future Improvements
 
-- Add accessibility enhancements
-- Improve mobile responsiveness
-- Add more interactive features
+- Add animations when switching tabs.
+- Expand content with more planetary facts.
 
 ## About
+
+This project is part of the **FreeCodeCamp JavaScript curriculum** and highlights **accessible tablist design, DOM manipulation, and recruiter‑ready presentation**.
